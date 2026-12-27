@@ -21,13 +21,9 @@ object ServiceLocator {
     }
 
     lateinit var api: BakeryApiService
-        private set
     lateinit var authRepository: AuthRepository
-        private set
     lateinit var productsRepository: ProductsRepository
-        private set
     lateinit var salesRepository: SalesRepository
-        private set
 }
 
 class BakeryPosApp : Application() {
