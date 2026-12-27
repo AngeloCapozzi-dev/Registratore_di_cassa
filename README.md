@@ -1,3 +1,5 @@
+<img width="1362" height="851" alt="Screenshot 2026-12-27 033004" src="https://github.com/user-attachments/assets/9a1378f9-89c3-4279-acbd-ac329a4e63db" />
+
 # Registratore di Cassa — Bakery POS
 
 Applicazione di punto cassa (POS) per **panetteria / pasticceria**.
